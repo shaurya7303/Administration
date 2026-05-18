@@ -1,21 +1,8 @@
 
 
-# **Student Management System**
+# **Administration**
 
 A comprehensive **Student Management System** built using **Django**, designed to manage student information, including enrollment, attendance, grades, and other administrative functionalities. This application is ideal for schools or educational institutions looking for a streamlined solution to manage student data.
-
-## **Table of Contents**
-- [Features](#features)
-- [Technologies Used](#technologies-used)
-- [Project Structure](#project-structure)
-- [Installation](#installation)
-- [Configuration](#configuration)
-- [Running the Project](#running-the-project)
-- [Screenshots](#screenshots)
-- [Testing](#testing)
-- [Contributing](#contributing)
-- [License](#license)
-
 ## **Features**
 - **Student Enrollment**: Manage student registration and update student details.
 - **Attendance Management**: Track and monitor student attendance.
@@ -104,30 +91,4 @@ If you've Dockerized the project, you can run it as follows:
 docker-compose up --build
 ```
 This will build the Docker image and run the Django application and the PostgreSQL service.
-
-## **Video Links**
-Watch the videos to learn in proper way.
-https://youtu.be/mM6vMMLYJHY
-
-
-## **Testing**
-You can run the unit tests with Django's built-in testing framework:
-
-```bash
-python manage.py test
-```
-
-This will run all the tests located in the `tests.py` files of your Django apps.
-
-## **Contributing**
-If you want to contribute to this project, please follow the steps below:
-1. Fork the repository.
-2. Create a new branch (`git checkout -b feature/your-feature-name`).
-3. Commit your changes (`git commit -am 'Add a new feature'`).
-4. Push to the branch (`git push origin feature/your-feature-name`).
-5. Create a pull request.
-
-## **License**
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
 
